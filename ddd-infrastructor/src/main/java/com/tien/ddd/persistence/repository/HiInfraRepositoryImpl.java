@@ -7,6 +7,6 @@ import org.springframework.stereotype.Repository;
 public class HiInfraRepositoryImpl implements HiDomainRepository {
     @Override
     public String sayHi(String who) {
-        return "Say hi in Infra";
+        return "Say " + who + " in Infra";
     }
 }
